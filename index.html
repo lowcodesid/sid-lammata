@@ -50,37 +50,27 @@ ul{margin:0}
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:var(--ink);color:var(--paper);padding:8px 12px;z-index:9}
 mark.ph{background:#FFE58A;color:#3A2E00;padding:0 .2em;border-radius:3px}
 
-/* header */
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding:28px 0}
-.brand{font-family:var(--display);font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
-.contact{display:flex;flex-wrap:wrap;gap:0 22px;font-size:15px}
-.contact a{display:inline-flex;align-items:center;min-height:44px}
-
 /* hero */
-.hero{display:flex;flex-wrap:wrap;gap:40px 56px;align-items:flex-end;padding:56px 0 40px}
-.hero-main{flex:999 1 560px;display:flex;flex-direction:column;gap:20px}
-.hero h1{font-size:clamp(40px,6vw,80px);line-height:1;letter-spacing:-.03em;font-weight:600}
-.hero-side{flex:1 1 300px;display:flex;flex-direction:column;gap:18px;color:var(--ink-2)}
-.status{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:var(--ink)}
-.status::before{content:"";width:9px;height:9px;border-radius:50%;background:#2F8F5B;box-shadow:0 0 0 4px #DCEFE3}
+.hero{display:flex;flex-wrap:wrap;gap:40px 64px;align-items:flex-start;padding:64px 0 48px}
+.id{flex:1 1 440px;display:flex;flex-direction:column;gap:18px}
+.hero h1{font-size:clamp(52px,7.4vw,96px);line-height:.95;letter-spacing:-.035em;font-weight:700}
+.reach{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.reach li{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;border-bottom:1px solid var(--line)}
+.reach span{flex:0 0 76px;font-size:14px;color:var(--ink-3)}
+.reach a{display:inline-flex;align-items:center;min-height:48px;font-size:19px;font-weight:500;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.reach a:hover{color:var(--accent-text);text-decoration:underline}
+.pitch{flex:1 1 380px;display:flex;flex-direction:column;gap:18px;color:var(--ink-2);padding-top:34px}
+.tagline{font-family:var(--display);font-weight:600;font-size:clamp(24px,2.4vw,30px);line-height:1.2;letter-spacing:-.015em;color:var(--ink);text-wrap:balance}
 .ctas{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--ink);color:var(--paper);text-decoration:none;border-radius:12px;font-weight:500}
 .btn:hover{color:var(--paper);background:#000}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line-2)}
 .btn.ghost:hover{border-color:var(--ink);color:var(--ink)}
 
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));border-top:1px solid var(--ink);margin-bottom:56px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));border-top:1px solid var(--ink);margin-bottom:56px}
 .stat{padding:22px 24px 4px 0;display:flex;flex-direction:column;gap:4px}
 .stat b{font-family:var(--display);font-weight:600;font-size:44px;line-height:1;letter-spacing:-.02em}
 .stat span{font-size:15px;color:var(--ink-3)}
-
-/* now */
-.now{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:32px;display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;margin-bottom:96px}
-.now-main{flex:999 1 460px;display:flex;flex-direction:column;gap:10px}
-.meta{font-size:15px;color:var(--ink-3)}
-.now h2{font-size:34px}
-.now-result{flex:1 1 220px;display:flex;flex-direction:column;gap:8px;padding-left:24px;border-left:1px solid var(--line)}
-.now-num{font-family:var(--mono);font-weight:500;font-size:40px;line-height:1.05;color:var(--accent-text)}
 
 /* builder band */
 .dark{background:var(--dk-bg);color:var(--dk-ink)}
@@ -94,11 +84,20 @@ mark.ph{background:#FFE58A;color:#3A2E00;padding:0 .2em;border-radius:3px}
 .tile h3{font-size:19px;color:var(--dk-ink)}
 .tile p{font-size:15.5px;color:var(--dk-ink-2)}
 .dark a{color:var(--cyan)}.dark a:hover{color:var(--dk-ink)}
-.stack{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.stack span{font-family:var(--mono);font-size:13px;padding:6px 12px;border:1px solid var(--dk-line);border-radius:999px;color:var(--dk-ink-2)}
-.proof{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
-.proof a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 18px;border:1px solid var(--dk-line);border-radius:12px;text-decoration:none;color:var(--dk-ink)}
-.proof a:hover{border-color:var(--cyan);color:var(--cyan)}
+.tl{font-family:var(--display);font-weight:600;font-size:15px}
+.skillset{margin-top:24px;padding-top:32px;border-top:1px solid var(--dk-line);display:flex;flex-direction:column;gap:20px}
+.skillset h3{font-size:22px}
+.pillgroups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px}
+.pillgroups h4{font-family:var(--body);font-weight:600;font-size:14px;color:var(--dk-ink-2);margin-bottom:10px;letter-spacing:0}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills span{font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid var(--dk-line);background:var(--dk-surface);color:var(--dk-ink)}
+.proof{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.lb{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none}
+.dark a.lb-cyan{background:var(--cyan);color:#06222A}
+.dark a.lb-amber{background:var(--amber);color:#2A1C00}
+.dark a.lb:hover{background:#FFFFFF;color:var(--dk-bg)}
+.lb-violet{border:1px dashed var(--violet);color:var(--violet);cursor:default}
+.lb em{font-style:normal;font-size:12.5px;font-weight:500;padding:2px 8px;border-radius:999px;background:rgba(192,132,252,.16)}
 
 /* sections */
 .sec{padding:96px 0 0}
@@ -111,12 +110,6 @@ mark.ph{background:#FFE58A;color:#3A2E00;padding:0 .2em;border-radius:3px}
 .cap .meta{font-size:14px;color:var(--sage);font-weight:500}
 .cap h3{font-size:21px}
 .cap p{color:var(--ink-2);font-size:16px}
-
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px}
-.skills h3{font-size:16px;margin-bottom:12px;color:var(--ink-3);font-family:var(--body);font-weight:600;letter-spacing:0}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
-.tags span{font-size:14.5px;padding:6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--ink-2)}
-.tags.ai span{background:var(--accent-bg);border-color:#EED6C2;color:#7A3706}
 
 .era{margin-top:48px}
 .era:first-of-type{margin-top:0}
@@ -138,34 +131,23 @@ mark.ph{background:#FFE58A;color:#3A2E00;padding:0 .2em;border-radius:3px}
 .venture{border:1px dashed var(--line-2);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
 .venture h5{margin:0;font-family:var(--display);font-size:17px;font-weight:600}
 
-.case{display:flex;flex-wrap:wrap;gap:32px 48px;background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:36px}
-.case-head{flex:1 1 260px;display:flex;flex-direction:column;gap:14px}
-.case-head .big{font-family:var(--display);font-weight:600;font-size:64px;line-height:.95;letter-spacing:-.03em;color:var(--accent-text)}
-.case-head .facts{display:flex;flex-direction:column;gap:6px;font-size:15px;color:var(--ink-3);padding-top:10px;border-top:1px solid var(--line)}
-.case-body{flex:999 1 460px;display:grid;gap:22px}
-.case-body h3{font-family:var(--body);font-weight:600;font-size:15px;letter-spacing:0;color:var(--sage);margin-bottom:4px}
-.case-body p{color:var(--ink-2)}
-
-.media{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
-.card{display:flex;flex-direction:column;gap:10px;padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:20px;text-decoration:none;color:var(--ink);transition:border-color .15s}
-.card:hover{border-color:var(--ink);color:var(--ink)}
-.card .meta{font-size:14px;color:var(--sage);font-weight:500}
-.card h3{font-size:19px;line-height:1.25}
-.card p{font-size:15px;color:var(--ink-3);flex:1}
-.card .go{font-size:15px;color:var(--accent-text);font-weight:500}
-
-.writing a{display:flex;flex-wrap:wrap;gap:6px 32px;padding:24px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
-.writing a:last-child{border-bottom:1px solid var(--line)}
-.writing .src{flex:0 0 180px;font-size:14px;color:var(--sage);font-weight:500;padding-top:3px}
-.writing .body{flex:1 1 360px;display:flex;flex-direction:column;gap:6px}
-.writing h3{font-size:20px}
-.writing p{font-size:15.5px;color:var(--ink-3)}
-.writing a:hover h3{color:var(--accent-text)}
-
+.ideas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.idea{display:flex;flex-direction:column;gap:10px;padding:26px;background:var(--surface);border:1px solid var(--line);border-radius:20px;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.idea:hover{border-color:var(--ink);color:var(--ink)}
+.idea .kind{font-size:14px;font-weight:600;color:var(--sage)}
+.idea h3{font-size:20px;line-height:1.25}
+.idea p{font-size:15.5px;color:var(--ink-3);flex:1}
+.idea .go{font-size:15px;font-weight:600;color:var(--accent-text)}
+.idea.feature{grid-column:1/-1;background:var(--accent-bg);border-color:#EED6C2}
+.idea.feature h3{font-size:clamp(24px,2.6vw,32px);max-width:720px}
+.idea.feature p{max-width:640px;color:var(--ink-2);flex:0 0 auto}
+@media (min-width:980px){.idea.feature{grid-column:span 2;grid-row:span 2;justify-content:flex-end;padding:36px}}
+.creds-box{margin-top:96px;padding:40px;background:#F0EEE9;border-radius:24px}
+.creds-box .sec-head{margin-bottom:24px}
 .creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px}
 .creds h3{font-size:18px;margin-bottom:8px}
 .creds ul{list-style:none;padding:0}
-.creds li{padding:12px 0;border-top:1px solid var(--line);display:flex;flex-direction:column}
+.creds li{padding:12px 0;border-top:1px solid #DDD8CD;display:flex;flex-direction:column}
 .creds li b{font-weight:600;font-size:16px}
 .creds li span{font-size:14.5px;color:var(--ink-3)}
 
@@ -183,11 +165,11 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 @media (max-width:600px){
   body{font-size:16px}
   .hero{padding-top:20px}
-  .now,.case{padding:24px}
-  .now-result{padding-left:0;border-left:0;padding-top:20px;border-top:1px solid var(--line)}
+  .creds-box{padding:24px}
+  .pitch{padding-top:0}
   .sec{padding-top:72px}
   .dark .wrap{padding-top:72px;padding-bottom:72px}
-  .when,.writing .src{flex-basis:100%}
+  .when{flex-basis:100%}
   .closing{padding:36px 24px}
 }
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
@@ -195,33 +177,27 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="wrap">
-  <header class="top">
-    <a class="brand" href="#main">Sid Lammata</a>
-    <nav class="contact" aria-label="Contact">
-      <a href="tel:+61448234475">0448 234 475</a>
-      <a href="mailto:sid.lammata@gmail.com">sid.lammata@gmail.com</a>
-      <a href="https://linkedin.com/in/sidlammata">LinkedIn</a>
-    </nav>
-  </header>
-</div>
-
 <main id="main">
 <div class="wrap">
-  <section class="hero">
-    <div class="hero-main">
-      <div class="label">AI strategy · adoption · delivery</div>
-      <h1>AI strategy that survives contact with the people who have to use it.</h1>
+  <header class="hero">
+    <div class="id">
+      <div class="label">AI Strategy and Adoption Consultant · Melbourne</div>
+      <h1>Sid Lammata</h1>
+      <ul class="reach" aria-label="Contact">
+        <li><span>Mobile</span><a href="tel:+61448234475">0448 234 475</a></li>
+        <li><span>Email</span><a href="mailto:sid.lammata@gmail.com">sid.lammata@gmail.com</a></li>
+        <li><span>LinkedIn</span><a href="https://linkedin.com/in/sidlammata">linkedin.com/in/sidlammata</a></li>
+      </ul>
     </div>
-    <div class="hero-side">
+    <div class="pitch">
+      <p class="tagline">AI strategy that survives contact with the people who have to use it.</p>
       <p>I help organisations close the gap between AI ambition and what actually ships. For 20 years I've been the person called in when leadership ambition and organisational capability aren't moving at the same speed, and I'm hands-on enough to build the first version myself.</p>
-      <div class="status">Currently <mark class="ph">[ROLE]</mark> at Clairea AI · Melbourne</div>
       <div class="ctas">
         <a class="btn" href="mailto:sid.lammata@gmail.com?subject=Let%27s%20talk">Start a conversation</a>
         <a class="btn ghost" href="#history">See my track record</a>
       </div>
     </div>
-  </section>
+  </header>
 
   <div class="stats" role="list">
     <div class="stat" role="listitem"><b>20+</b><span>years leading transformation</span></div>
@@ -229,37 +205,32 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     <div class="stat" role="listitem"><b>4</b><span>countries of distributed teams</span></div>
     <div class="stat" role="listitem"><b>4 mo</b><span>fastest zero-to-market product</span></div>
   </div>
-
-  <section class="now" aria-labelledby="now-h">
-    <div class="now-main">
-      <div class="meta">Now · <mark class="ph">[ROLE]</mark> · Jul 2026 to present</div>
-      <h2 id="now-h">Clairea AI</h2>
-      <p><mark class="ph">[WHAT CLAIREA DOES, ONE LINE]</mark>. I <mark class="ph">[WHAT YOU OWN, ONE LINE]</mark>.</p>
-    </div>
-    <div class="now-result">
-      <div class="now-num"><mark class="ph">[NUMBER]</mark></div>
-      <div class="meta"><mark class="ph">[WHAT THE ADOPTION NUMBER MEASURES]</mark></div>
-    </div>
-  </section>
 </div>
 
 <section class="dark" aria-labelledby="build-h">
   <div class="wrap">
     <div class="label">The builder</div>
-    <h2 id="build-h">Base-level wizardry: I build the thing before you buy the thing.</h2>
-    <p class="lead">Most AI strategists stop at the slide. I keep going. Claude Code, custom Skills and MCP connectors are my daily tools, so clients see a working version early and their teams learn the basics alongside me, which means it keeps running after I leave.</p>
+    <h2 id="build-h">Base-level wizardry: I turn an AI idea into something your team can try on Monday.</h2>
+    <p class="lead">No jargon, no black boxes. Most AI advice stops at the slide deck. I keep going until people are actually using it, and I make sure your team understands it well enough to run it without me.</p>
     <div class="tiles">
-      <div class="tile"><code style="color:var(--cyan)">claude code</code><h3>Prototypes in days</h3><p>Working apps and internal tools that de-risk an investment decision before the budget is committed.</p></div>
-      <div class="tile"><code style="color:var(--violet)">skills</code><h3>Packaged know-how</h3><p>My own design system, an idea stress-tester and a brand-ops runbook, each built as a reusable Claude Skill.</p></div>
-      <div class="tile"><code style="color:var(--amber)">mcp</code><h3>AI where work happens</h3><p>Claude connected to mail, calendar, deploys and docs, so AI sits inside the workflow people already use.</p></div>
-      <div class="tile"><code style="color:var(--emerald)">teach</code><h3>Basics that stick</h3><p>Hands-on sessions that get non-technical teams prompting, reviewing and shipping safely in week one.</p></div>
+      <div class="tile"><span class="tl" style="color:var(--cyan)">Show, don't tell</span><h3>A working demo in days</h3><p>Instead of a 40-page proposal, you get something you can click, test with real staff and judge before spending the big money.</p></div>
+      <div class="tile"><span class="tl" style="color:var(--violet)">Bottle the know-how</span><h3>Your best people, on repeat</h3><p>I turn how your experts actually do the work into simple AI helpers, so good judgement scales past one person's calendar.</p></div>
+      <div class="tile"><span class="tl" style="color:var(--amber)">Meet people where they work</span><h3>AI inside the tools you have</h3><p>Email, calendars and documents your team already uses, not yet another app nobody logs into.</p></div>
+      <div class="tile"><span class="tl" style="color:var(--emerald)">Teach the basics</span><h3>Confident in week one</h3><p>Plain-English, hands-on sessions so non-technical teams know what to ask AI, what to check, and when not to trust it.</p></div>
     </div>
-    <div class="stack" aria-label="Tools">
-      <span>Claude Code</span><span>Claude Skills</span><span>MCP</span><span>AWS Bedrock</span><span>Kiro</span><span>AWS Transform</span><span>Copilot Studio</span><span>Low-code</span>
+    <div class="skillset">
+      <h3>Skills and focus areas</h3>
+      <div class="pillgroups">
+        <div><h4>AI</h4><div class="pills"><span>AI strategy and governance</span><span>AI adoption and enablement</span><span>Use-case discovery</span><span>Rapid prototyping</span><span>AWS Bedrock</span><span>Copilot Studio</span><span>Claude</span></div></div>
+        <div><h4>Strategy</h4><div class="pills"><span>Strategy execution</span><span>Roadmap prioritisation</span><span>Operating model design</span><span>Delivery metrics and OKRs</span><span>Stakeholder management</span></div></div>
+        <div><h4>Delivery</h4><div class="pills"><span>Product leadership</span><span>Agile coaching</span><span>Scrum, Kanban, SAFe</span><span>Distributed team leadership</span></div></div>
+        <div><h4>Technical</h4><div class="pills"><span>Cloud migration</span><span>Platform modernisation</span><span>Business analysis</span><span>BPMN, UML</span><span>Machine learning products</span></div></div>
+      </div>
     </div>
     <div class="proof">
-      <a href="https://lowcodesid.github.io/">Prototype portfolio →</a>
-      <a href="https://lowcodesid.github.io/AI-governance/">AI Governance Playbook →</a>
+      <a class="lb lb-cyan" href="https://lowcodesid.github.io/">See the prototype portfolio <span aria-hidden="true">→</span></a>
+      <a class="lb lb-amber" href="https://lowcodesid.github.io/AI-governance/">Read the AI Governance Playbook <span aria-hidden="true">→</span></a>
+      <span class="lb lb-violet" aria-disabled="true">Case studies and use cases <em>Coming soon</em></span>
     </div>
   </div>
 </section>
@@ -274,16 +245,6 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
       <div class="cap"><div class="meta">Delivery</div><h3>Agile delivery at scale</h3><p>Fifteen years coaching Scrum, Kanban and SAFe across teams in Australia, India, the UK and Portugal, by removing blockers, not adding process.</p></div>
       <div class="cap"><div class="meta">Operating model</div><h3>Capability uplift and ways of working</h3><p>Playbooks, rhythms and governance forums that let organisations scale AI literacy, Agile maturity and delivery visibility on their own.</p></div>
       <div class="cap"><div class="meta">Transformation</div><h3>Platform modernisation and cloud</h3><p>Mainframe to ASP.NET at Superpartners, on-premises to AWS at Insignia Financial, and Europe's first V.me by Visa wallet implementation.</p></div>
-    </div>
-  </section>
-
-  <section class="sec" aria-labelledby="skills-h">
-    <div class="sec-head"><h2 id="skills-h">Skills and focus areas</h2></div>
-    <div class="skills">
-      <div><h3>AI</h3><div class="tags ai"><span>AI strategy and governance</span><span>AI adoption and enablement</span><span>Use-case discovery</span><span>Claude Code, Skills, MCP</span><span>AWS Bedrock</span><span>Copilot Studio</span><span>Rapid prototyping</span></div></div>
-      <div><h3>Strategy</h3><div class="tags"><span>Strategy execution</span><span>Roadmap prioritisation</span><span>Operating model design</span><span>Delivery metrics and OKRs</span><span>Stakeholder management</span></div></div>
-      <div><h3>Delivery</h3><div class="tags"><span>Product leadership</span><span>Agile coaching</span><span>Scrum, Kanban, SAFe</span><span>Distributed team leadership</span></div></div>
-      <div><h3>Technical</h3><div class="tags"><span>Cloud migration</span><span>Platform modernisation</span><span>Business analysis</span><span>BPMN, UML</span><span>Machine learning products</span></div></div>
     </div>
   </section>
 
@@ -328,7 +289,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
             <li>Rebuilt Jira workflows, cross-team dependency tracking and reporting, giving leadership real-time delivery visibility.</li>
             <li>Coached people leaders one-on-one on Agile mindset and practical delivery.</li>
           </ul>
-          <div class="callout"><strong>Zero to market in 4 months with a team of 4</strong>, while coaching 4 other teams at the same time. <a href="#elmo">Read the case study</a></div>
+          <div class="callout"><strong>Zero to market in 4 months with a team of 4</strong>, while coaching 4 other teams at the same time.</div>
           <div class="chips"><span>Product leadership</span><span>Agile coaching</span><span>Operating model</span><span>OKRs</span></div>
         </div>
       </div>
@@ -395,41 +356,19 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     </div>
   </section>
 
-  <section class="sec" id="elmo" aria-labelledby="elmo-h">
-    <div class="sec-head"><h2 id="elmo-h">Case study: ELMO Experiences</h2><p>How a delivery coach ended up shipping a product in 4 months.</p></div>
-    <div class="case">
-      <div class="case-head">
-        <div class="big">4 months</div>
-        <p>Zero to public launch with a team of 4.</p>
-        <div class="facts"><span>Launched 2 August 2021</span><span>HRIS module for employee lifecycle events</span><span>Delivered while coaching 4 other teams</span></div>
-      </div>
-      <div class="case-body">
-        <div><h3>The problem</h3><p>ELMO's HR customers needed a way to guide employees through the moments that matter, such as onboarding, role changes and offboarding, as connected journeys rather than scattered tasks. <mark class="ph">[CHECK THIS FRAMING]</mark></p></div>
-        <div><h3>What I did</h3><p>Seconded from delivery coaching into the Product Manager role, I assembled a 4-person team, shaped Experiences as a journey builder, and ran discovery and delivery as one tight loop, while still coaching 4 other delivery teams.</p></div>
-        <div><h3>The result</h3><p>Experiences launched publicly on 2 August 2021, four months after kick-off. <mark class="ph">[ADD AN ADOPTION OR CUSTOMER RESULT IF YOU HAVE ONE]</mark></p></div>
-      </div>
+  <section class="sec" aria-labelledby="ideas-h">
+    <div class="sec-head"><h2 id="ideas-h">Ideas in the wild</h2><p>Frameworks I've published, things I've built and what I've written along the way.</p></div>
+    <div class="ideas">
+      <a class="idea feature" href="https://lowcodesid.github.io/AI-governance/"><div class="kind">Framework</div><h3>AI Governance Playbook, field reference v1.0</h3><p>12 sections covering risk classification, RACI, use-case prioritisation, responsible AI and executive comms. Built for leaders who need to say yes to AI safely.</p><span class="go">Read the playbook →</span></a>
+      <a class="idea" href="https://www.linkedin.com/pulse/organisational-weather-can-you-predict-your-nextstorm-sid-lammata-twktc/"><div class="kind">Article · Strategy</div><h3>Organisational Weather: can you predict your next storm?</h3><p>Reading the early signals of disruption before they become crises.</p><span class="go">Read on LinkedIn →</span></a>
+      <a class="idea" href="https://lowcodesid.github.io/"><div class="kind">Prototypes</div><h3>AI-assisted and low-code experiments</h3><p>A living log of working apps, built fast to test ideas before anyone commits budget.</p><span class="go">Browse the portfolio →</span></a>
+      <a class="idea" href="https://www.linkedin.com/pulse/tourist-visas-demystified-sid-lammata/"><div class="kind">Article · Travel tech</div><h3>Tourist Visas Demystified</h3><p>From the Easy2Visa years: why visa systems are so hard, and how tech could simplify them.</p><span class="go">Read on LinkedIn →</span></a>
+      <a class="idea" href="https://www.linkedin.com/pulse/evolution-travel-document-sid-lammata/"><div class="kind">Article · Travel tech</div><h3>The Evolution of the Travel Document</h3><p>From paper stamps to digital credentials, and what borderless identity might look like next.</p><span class="go">Read on LinkedIn →</span></a>
+      <a class="idea" href="https://linkedin.com/in/sidlammata"><div class="kind">Profile</div><h3>Recommendations and endorsements</h3><p>What peers and clients say, in their own words.</p><span class="go">View LinkedIn →</span></a>
     </div>
   </section>
 
-  <section class="sec" aria-labelledby="media-h">
-    <div class="sec-head"><h2 id="media-h">Portfolio and media</h2></div>
-    <div class="media">
-      <a class="card" href="https://linkedin.com/in/sidlammata"><div class="meta">LinkedIn</div><h3>Profile, endorsements and recommendations</h3><p>The full career story with peer and client testimonials.</p><span class="go">View profile →</span></a>
-      <a class="card" href="https://lowcodesid.github.io/AI-governance/"><div class="meta">Framework</div><h3>AI Governance Playbook, field reference v1.0</h3><p>12 sections covering risk classification, RACI, use-case prioritisation, responsible AI and exec comms.</p><span class="go">View playbook →</span></a>
-      <a class="card" href="https://lowcodesid.github.io/"><div class="meta">GitHub</div><h3>AI-assisted and low-code prototypes</h3><p>Working apps built fast: the method I use to de-risk and validate AI initiatives.</p><span class="go">View portfolio →</span></a>
-      <a class="card" href="#elmo"><div class="meta">Case study</div><h3>Zero to market in 4 months: ELMO Experiences</h3><p>Leading a team of 4 to ship an HRIS module while coaching 4 other teams.</p><span class="go">Read case study →</span></a>
-    </div>
-  </section>
-
-  <section class="sec writing" aria-labelledby="w-h">
-    <div class="sec-head"><h2 id="w-h">Thinking and writing</h2></div>
-    <a href="https://www.linkedin.com/pulse/organisational-weather-can-you-predict-your-nextstorm-sid-lammata-twktc/"><div class="src">Strategy · LinkedIn</div><div class="body"><h3>Organisational Weather: can you predict your next storm?</h3><p>Reading the early signals of organisational disruption before they become crises, and why most leaders only notice the weather once it's raining.</p></div></a>
-    <a href="https://www.linkedin.com/pulse/tourist-visas-demystified-sid-lammata/"><div class="src">Travel tech · LinkedIn</div><div class="body"><h3>Tourist Visas Demystified</h3><p>Written in the Easy2Visa years: the complexity of tourist visa systems and the case for a simpler, technology-driven approach.</p></div></a>
-    <a href="https://www.linkedin.com/pulse/evolution-travel-document-sid-lammata/"><div class="src">Travel tech · LinkedIn</div><div class="body"><h3>The Evolution of the Travel Document</h3><p>From paper stamps to digital credentials, and what the next generation of borderless identity might look like.</p></div></a>
-    <a href="https://lowcodesid.github.io/"><div class="src">Prototyping · GitHub</div><div class="body"><h3>AI vibe coding and low-code experiments</h3><p>A living log of working prototypes built with AI-assisted development.</p></div></a>
-  </section>
-
-  <section class="sec" aria-labelledby="creds-h">
+  <section class="sec creds-box" aria-labelledby="creds-h">
     <div class="sec-head"><h2 id="creds-h">Credentials</h2></div>
     <div class="creds">
       <div><h3>Certifications</h3><ul>
