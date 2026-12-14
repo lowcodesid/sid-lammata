@@ -133,6 +133,48 @@ mark.ph{background:#FFE58A;color:#3A2E00;padding:0 .2em;border-radius:3px}
 .venture{border:1px dashed var(--line-2);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:6px}
 .venture h5{margin:0;font-family:var(--display);font-size:17px;font-weight:600}
 
+/* timeline */
+.k-ai{background:#C2590A}.k-prod{background:#3346D3}.k-del{background:#4A6B66}.k-ana{background:#9C8F7A}.k-fnd{background:#870CF7}
+.k-ai-t{color:#A84C08}.k-prod-t{color:#2B3BB8}.k-del-t{color:#3D5A55}.k-ana-t{color:#6E6352}.k-fnd-t{color:#7108D0}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14.5px;color:var(--ink-2);margin-bottom:18px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.overview{margin-bottom:40px}
+.bar{position:relative;height:18px;border-radius:999px;background:#EEEBE4;overflow:hidden}
+.bar b{position:absolute;top:0;bottom:0;border-right:2px solid var(--paper)}
+.bar b.fnd{top:auto;height:5px;bottom:0;border:0;opacity:.9}
+.ticks{position:relative;height:22px;margin-top:6px;font-family:var(--mono);font-size:12.5px;color:var(--ink-3)}
+.ticks span{position:absolute;top:0}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.job{display:grid;grid-template-columns:190px 28px minmax(0,1fr);column-gap:16px;position:relative;padding-bottom:36px}
+.job::before{content:"";position:absolute;left:219px;top:14px;bottom:-14px;width:2px;background:var(--line-2)}
+.job:last-child::before{display:none}
+.dates{text-align:right;display:flex;flex-direction:column;gap:6px;align-items:flex-end;padding-top:2px}
+.dates span{font-family:var(--mono);font-size:13.5px;color:var(--ink-2)}
+.dates em{font-style:normal;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:#EFECE5;color:var(--ink)}
+.node{width:18px;height:18px;border-radius:50%;margin:3px auto 0;position:relative;z-index:1;box-shadow:0 0 0 5px var(--paper)}
+.k-ai-row .node{background:#C2590A}.k-prod-row .node{background:#3346D3}.k-del-row .node{background:#4A6B66}.k-ana-row .node{background:#9C8F7A}
+.job-body{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px;display:flex;flex-direction:column;gap:6px}
+.job-body .kind{font-size:13.5px;font-weight:600}
+.job-body h3{font-size:22px}
+.job-body .sub{color:var(--ink-3);font-size:15px}
+.job-body .hl{color:var(--ink);font-size:16px;margin-top:4px}
+.job-body details{margin-top:4px}
+.job-body summary{cursor:pointer;font-size:14.5px;font-weight:600;color:var(--accent-text);min-height:32px;display:inline-flex;align-items:center}
+.job-body details ul{padding-left:20px;color:var(--ink-2);font-size:15.5px}
+.job-body details li{margin:6px 0}
+.side{margin-top:10px;padding:14px 16px;border-radius:12px;border:1.5px dashed #B98AF0;background:#F7F1FE;display:flex;flex-direction:column;gap:4px}
+.side h4{font-size:18px}
+.side p{font-size:15px;color:var(--ink-2)}
+@media (max-width:600px){
+  .job{grid-template-columns:22px minmax(0,1fr);column-gap:12px}
+  .job::before{left:10px}
+  .dates{grid-column:2;grid-row:1;flex-direction:row;align-items:center;justify-content:flex-start;text-align:left;margin-bottom:8px}
+  .node{grid-column:1;grid-row:1;width:14px;height:14px;margin-top:6px}
+  .job-body{grid-column:2}
+  .ticks span:nth-child(2),.ticks span:nth-child(4){display:none}
+}
+
 .ideas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
 .idea{display:flex;flex-direction:column;gap:10px;padding:26px;background:var(--surface);border:1px solid var(--line);border-radius:20px;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
 .idea:hover{border-color:var(--ink);color:var(--ink)}
@@ -252,111 +294,136 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   </section>
 
   <section class="sec" id="history" aria-labelledby="hist-h">
-    <div class="sec-head"><h2 id="hist-h">Career history</h2><p>Two decades across India, the UK and Australia, from graduate programmer to AI adoption lead.</p></div>
+    <div class="sec-head"><h2 id="hist-h">Career history</h2><p>21 years across India, the UK and Australia. The colour shows the kind of work.</p></div>
 
-    <div class="era">
-      <div class="era-head"><h3>AI-era transformation</h3><span>2019 – 2026 · Australia</span></div>
+    <div class="legend" aria-label="Type of work">
+      <span><i class="k-ai"></i>AI strategy and adoption</span>
+      <span><i class="k-prod"></i>Product leadership</span>
+      <span><i class="k-del"></i>Agile delivery and coaching</span>
+      <span><i class="k-ana"></i>Analysis and engineering</span>
+      <span><i class="k-fnd"></i>Founder</span>
+    </div>
 
-      <div class="role">
-        <div class="when">Jul 2026 – Dec 2026</div>
-        <div class="what">
-          <h4>Clairea AI</h4>
+    <div class="overview" aria-hidden="true">
+      <div class="bar">
+        <b class="k-ana" style="left:0%;width:30%" title="Accenture, TCS, Cognizant"></b>
+        <b class="k-prod" style="left:30%;width:9.3%" title="WorldPay"></b>
+        <b class="k-del" style="left:39.3%;width:23.4%" title="Bridge, Bupa, Betfair, OUA, Factor5"></b>
+        <b class="k-del" style="left:62.7%;width:4.7%" title="Everest Engineering"></b>
+        <b class="k-prod" style="left:69.6%;width:13.2%" title="ELMO Software"></b>
+        <b class="k-ai" style="left:83.7%;width:14%" title="Arinco"></b>
+        <b class="k-ai" style="left:97.7%;width:2.3%" title="Clairea AI"></b>
+        <b class="k-fnd fnd" style="left:62.7%;width:4.7%" title="Easy2Visa"></b>
+      </div>
+      <div class="ticks"><span style="left:0%">2005</span><span style="left:20.6%">2010</span><span style="left:44%">2015</span><span style="left:67.3%">2020</span><span style="right:0">2026</span></div>
+    </div>
+
+    <ol class="timeline">
+      <li class="job k-ai-row">
+        <div class="dates"><span>Jul 2026 – Dec 2026</span><em>6 mo</em></div>
+        <div class="node"></div>
+        <div class="job-body">
+          <div class="kind k-ai-t">AI strategy and adoption</div>
+          <h3>Clairea AI</h3>
           <div class="sub"><mark class="ph">[ROLE]</mark></div>
-          <ul><li><mark class="ph">[WHAT YOU OWN]</mark></li><li><mark class="ph">[ADOPTION OUTCOME WITH NUMBER]</mark></li></ul>
+          <p class="hl"><mark class="ph">[ONE OUTCOME, OR DELETE THIS LINE]</mark></p>
         </div>
-      </div>
+      </li>
 
-      <div class="role">
-        <div class="when">May 2023 – <mark class="ph">[END]</mark></div>
-        <div class="what">
-          <h4>Arinco</h4>
+      <li class="job k-ai-row">
+        <div class="dates"><span>May 2023 – <mark class="ph">[END]</mark></span><em>3 yrs</em></div>
+        <div class="node"></div>
+        <div class="job-body">
+          <div class="kind k-ai-t">AI strategy and adoption</div>
+          <h3>Arinco</h3>
           <div class="sub">Senior Business Consultant, AI Adoption</div>
-          <ul>
+          <p class="hl">Ran AI use-case discovery and delivered an AWS Bedrock data transformation for a financial services client.</p>
+          <details><summary>Details</summary><ul>
             <li>Led AI use-case discovery workshops, mapping end-to-end processes and turning pain points into a pipeline scored on value, strategic fit and feasibility.</li>
-            <li>Managed delivery of an AI-powered data transformation on AWS Bedrock (Kiro and AWS Transform) for a financial services client, owning product and programme from requirements to rollout.</li>
-            <li>Directed Insignia Financial's on-premises to AWS cloud migration, keeping stakeholders aligned across a complex enterprise environment.</li>
-            <li>Won stakeholder buy-in by rapid-prototyping AI use cases in Copilot Studio, de-risking investment before full build.</li>
-          </ul>
-          <div class="chips"><span>AI governance</span><span>Use-case discovery</span><span>AWS Bedrock</span><span>Copilot Studio</span><span>Cloud migration</span></div>
+            <li>Managed delivery of an AI-powered data transformation on AWS Bedrock (Kiro and AWS Transform), owning product and programme from requirements to rollout.</li>
+            <li>Directed Insignia Financial's on-premises to AWS cloud migration across a complex enterprise environment.</li>
+            <li>Won stakeholder buy-in by rapid-prototyping AI use cases in Copilot Studio before full build.</li>
+          </ul></details>
         </div>
-      </div>
+      </li>
 
-      <div class="role">
-        <div class="when">Jun 2020 – Apr 2023</div>
-        <div class="what">
-          <h4>ELMO Software</h4>
+      <li class="job k-prod-row">
+        <div class="dates"><span>Jun 2020 – Apr 2023</span><em>2 yrs 11 mo</em></div>
+        <div class="node"></div>
+        <div class="job-body">
+          <div class="kind k-prod-t">Product leadership</div>
+          <h3>ELMO Software</h3>
           <div class="sub">Business Consultant, Product and Delivery</div>
-          <ul>
+          <p class="hl">Shipped the Experiences module from zero to market in 4 months with a team of 4, while coaching 4 other teams.</p>
+          <details><summary>Details</summary><ul>
+            <li>Seconded as Product Manager: assembled and led the team that launched Experiences publicly on 2 August 2021.</li>
             <li>Coached delivery across 4 Agile teams, improving throughput, cycle times and feature velocity.</li>
-            <li>Seconded as Product Manager: assembled and led a 4-person team that shipped the Experiences module from zero to market in 4 months, launched publicly on 2 August 2021.</li>
-            <li>Rebuilt Jira workflows, cross-team dependency tracking and reporting, giving leadership real-time delivery visibility.</li>
+            <li>Rebuilt Jira workflows, cross-team dependency tracking and reporting for real-time delivery visibility.</li>
             <li>Coached people leaders one-on-one on Agile mindset and practical delivery.</li>
-          </ul>
-          <div class="callout"><strong>Zero to market in 4 months with a team of 4</strong>, while coaching 4 other teams at the same time.</div>
-          <div class="chips"><span>Product leadership</span><span>Agile coaching</span><span>Operating model</span><span>OKRs</span></div>
+          </ul></details>
         </div>
-      </div>
+      </li>
 
-      <div class="role">
-        <div class="when">Jan 2019 – Jan 2020</div>
-        <div class="what">
-          <h4>Everest Engineering</h4>
+      <li class="job k-del-row">
+        <div class="dates"><span>Jan 2019 – Jan 2020</span><em>1 yr</em></div>
+        <div class="node"></div>
+        <div class="job-body">
+          <div class="kind k-del-t">Agile delivery and coaching</div>
+          <h3>Everest Engineering</h3>
           <div class="sub">Business Consultant, Agile Delivery</div>
-          <ul>
-            <li>Coached distributed teams across Melbourne and India on Scrum, Kanban and self-organisation for Shell Card Online.</li>
-            <li>Shaped and delivered a roster management mobile app in 3 months, on scope and on schedule.</li>
-          </ul>
-          <div class="venture">
-            <h5>Parallel venture: Easy2Visa, founder and product designer</h5>
-            <p style="color:var(--ink-2);font-size:15.5px">Conceived, designed and launched a platform that simplifies visa navigation, while consulting full-time. Designed the product and brand solo, managed an outsourced developer, and took it to market with zero external funding.</p>
+          <p class="hl">Coached distributed teams across Melbourne and India, and shipped a roster management app in 3 months.</p>
+          <div class="side">
+            <div class="kind k-fnd-t">Founder · in parallel</div>
+            <h4>Easy2Visa</h4>
+            <p>Designed and launched a visa navigation platform solo while consulting full-time, with zero external funding.</p>
           </div>
         </div>
-      </div>
-    </div>
+      </li>
 
-    <div class="era">
-      <div class="era-head"><h3>Delivery leadership at scale</h3><span>2014 – 2019 · Australia</span></div>
-      <div class="role">
-        <div class="when">Jan 2014 – Dec 2019</div>
-        <div class="what">
-          <h4>Bridge, Bupa, Betfair, OUA, Factor5</h4>
+      <li class="job k-del-row">
+        <div class="dates"><span>Jan 2014 – Dec 2019</span><em>6 yrs</em></div>
+        <div class="node"></div>
+        <div class="job-body">
+          <div class="kind k-del-t">Agile delivery and coaching</div>
+          <h3>Bridge, Bupa, Betfair, OUA, Factor5</h3>
           <div class="sub">Scrum Master and Product Owner</div>
-          <ul>
-            <li>Built Tradie Match at Bridge, a self-evolving ML ranking algorithm that drove 40% growth in tradie response and helped re-fund the startup.</li>
-            <li>Delivered the UNSW digital handbook (Factor5), Bupa's customer transformation MVP and the BPoint payment gateway (OUA), all on time and on scope.</li>
+          <p class="hl">Built Tradie Match at Bridge, an ML ranking that drove 40% growth in tradie response and helped re-fund the startup.</p>
+          <details><summary>Details</summary><ul>
+            <li>Delivered the UNSW digital handbook (Factor5), Bupa's customer transformation MVP and the BPoint payment gateway (OUA), on time and on scope.</li>
             <li>Built Betfair's offshore-onshore Agile model from scratch, linking Melbourne and Porto for the first time.</li>
             <li>Ran distributed delivery across Australia, India and Portugal.</li>
-          </ul>
-          <div class="chips"><span>Machine learning</span><span>Scrum, Kanban, SAFe</span><span>Distributed teams</span><span>Payments</span></div>
+          </ul></details>
         </div>
-      </div>
-    </div>
+      </li>
 
-    <div class="era">
-      <div class="era-head"><h3>Technical and analytical foundation</h3><span>2005 – 2014 · India and UK</span></div>
-      <div class="role">
-        <div class="when">Jan 2012 – Jan 2014</div>
-        <div class="what">
-          <h4>WorldPay</h4>
-          <div class="sub">Product Owner</div>
-          <ul>
-            <li>Led the first joint implementation of the V.me by Visa digital wallet across Europe.</li>
-            <li>Delivered NextGen Hosted Payment Pages: platform and device agnostic, at enterprise scale.</li>
-          </ul>
+      <li class="job k-prod-row">
+        <div class="dates"><span>Jan 2012 – Jan 2014</span><em>2 yrs</em></div>
+        <div class="node"></div>
+        <div class="job-body">
+          <div class="kind k-prod-t">Product leadership</div>
+          <h3>WorldPay</h3>
+          <div class="sub">Product Owner · UK</div>
+          <p class="hl">Led the first joint implementation of the V.me by Visa digital wallet across Europe.</p>
+          <details><summary>Details</summary><ul>
+            <li>Delivered NextGen Hosted Payment Pages: platform and device agnostic, at enterprise scale, in a dispersed Agile model.</li>
+          </ul></details>
         </div>
-      </div>
-      <div class="role">
-        <div class="when">Aug 2005 – Jan 2012</div>
-        <div class="what">
-          <h4>Accenture, TCS, Cognizant</h4>
-          <div class="sub">Business Analyst and Graduate Programmer</div>
-          <ul>
-            <li>Process transformation at AEGON Insurance (Accenture); data migration at AVIVA Life and Superpartners (TCS); QA and BA foundations at UnitedHealth Group (Cognizant).</li>
+      </li>
+
+      <li class="job k-ana-row">
+        <div class="dates"><span>Aug 2005 – Jan 2012</span><em>6 yrs 5 mo</em></div>
+        <div class="node"></div>
+        <div class="job-body">
+          <div class="kind k-ana-t">Analysis and engineering</div>
+          <h3>Accenture, TCS, Cognizant</h3>
+          <div class="sub">Business Analyst and Graduate Programmer · India and UK</div>
+          <p class="hl">Process transformation at AEGON, data migration at AVIVA and Superpartners, QA and BA at UnitedHealth Group.</p>
+          <details><summary>Details</summary><ul>
             <li>Built the systems thinking (COBOL, BPMN, UML, data architecture) that underpins everything since.</li>
-          </ul>
+          </ul></details>
         </div>
-      </div>
-    </div>
+      </li>
+    </ol>
   </section>
 
   <section class="sec" aria-labelledby="ideas-h">
