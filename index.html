@@ -69,6 +69,13 @@ mark.ph{background:#FFE58A;color:#3A2E00;padding:0 .2em;border-radius:3px}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line-2)}
 .btn.ghost:hover{border-color:var(--ink);color:var(--ink)}
 
+.badges{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;padding:18px 0;border-top:1px solid var(--line);margin-bottom:8px}
+.badges-label{font-family:var(--display);font-weight:600;font-size:15px;color:var(--sage)}
+.badges ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.badges li{display:flex;align-items:center;gap:10px;padding:6px 14px 6px 6px;background:var(--surface);border:1px solid var(--line);border-radius:999px}
+.seal{display:inline-grid;place-items:center;min-width:40px;height:40px;padding:0 6px;border-radius:999px;font-family:var(--display);font-weight:700;font-size:12px;letter-spacing:.01em}
+.badges li b{display:block;font-size:14px;font-weight:600;line-height:1.2}
+.badges li small{display:block;font-size:12.5px;color:var(--ink-3);line-height:1.2}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));border-top:1px solid var(--ink);margin-bottom:56px}
 .stat{padding:22px 24px 4px 0;display:flex;flex-direction:column;gap:4px}
 .stat b{font-family:var(--display);font-weight:600;font-size:44px;line-height:1;letter-spacing:-.02em}
@@ -185,7 +192,7 @@ mark.ph{background:#FFE58A;color:#3A2E00;padding:0 .2em;border-radius:3px}
 .idea.feature{grid-column:1/-1;background:var(--accent-bg);border-color:#EED6C2}
 .idea.feature h3{font-size:clamp(24px,2.6vw,32px);max-width:720px}
 .idea.feature p{max-width:640px;color:var(--ink-2);flex:0 0 auto}
-@media (min-width:980px){.idea.feature{grid-column:span 2;grid-row:span 2;justify-content:flex-end;padding:36px}}
+@media (min-width:980px){.ideas{grid-template-columns:repeat(3,minmax(0,1fr))}.idea.feature{grid-column:1/-1;padding:36px}}
 .creds-box{margin-top:96px;padding:40px;background:#F0EEE9;border-radius:24px}
 .creds-box .sec-head{margin-bottom:24px}
 .creds{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px}
@@ -235,14 +242,25 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     </div>
     <div class="pitch">
       <p class="tagline">AI strategy that survives contact with the people who have to use it.</p>
-      <p>I help organisations close the gap between AI ambition and what actually ships. For 20 years I've been the person called in when leadership ambition and organisational capability aren't moving at the same speed, and I'm hands-on enough to build the first version myself.</p>
+      <p>I help organisations close the gap between AI ambition and what actually ships. I'm the person called in when leadership ambition and organisational capability aren't moving at the same speed.</p>
       <div class="status">Available now for senior AI roles and advisory work</div>
       <div class="ctas">
-        <a class="btn" href="mailto:sid.lammata@gmail.com?subject=Let%27s%20talk">Start a conversation</a>
-        <a class="btn ghost" href="#history">See my track record</a>
+        <a class="btn" href="#history">See my career history</a>
       </div>
     </div>
   </header>
+
+  <section class="badges" aria-label="Certifications and qualifications">
+    <div class="badges-label">Credentials</div>
+    <ul>
+      <li><span class="seal" style="background:#232F3E;color:#FF9900">AWS</span><span><b>Certified AI Practitioner</b><small>Amazon Web Services</small></span></li>
+      <li><span class="seal" style="background:#0A4F8F;color:#fff">SAFe</span><span><b>SAFe Agilist</b><small>Scaled Agile</small></span></li>
+      <li><span class="seal" style="background:#009FDA;color:#fff">CSM</span><span><b>Certified Scrum Master</b><small>Scrum Alliance</small></span></li>
+      <li><span class="seal" style="background:#F26C1D;color:#fff">CSPO</span><span><b>Certified Scrum Product Owner</b><small>Scrum Alliance</small></span></li>
+      <li><span class="seal" style="background:#E7E3DA;color:#201D17">B.Tech</span><span><b>Electrical and Electronics Eng.</b><small>Bachelor of Technology, India</small></span></li>
+    </ul>
+    <!-- Claude Academy badges: add here as linked items once earned (see certifications plan). -->
+  </section>
 
   <div class="stats" role="list">
     <div class="stat" role="listitem"><b>20+</b><span>years leading transformation</span></div>
@@ -266,10 +284,10 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
     <div class="skillset">
       <h3>Skills and focus areas</h3>
       <div class="pillgroups">
-        <div><h4>AI</h4><div class="pills"><span>AI strategy and governance</span><span>AI adoption and enablement</span><span>Use-case discovery</span><span>Rapid prototyping</span><span>AWS Bedrock</span><span>Copilot Studio</span><span>Claude</span></div></div>
-        <div><h4>Strategy</h4><div class="pills"><span>Strategy execution</span><span>Roadmap prioritisation</span><span>Operating model design</span><span>Delivery metrics and OKRs</span><span>Stakeholder management</span></div></div>
-        <div><h4>Delivery</h4><div class="pills"><span>Product leadership</span><span>Agile coaching</span><span>Scrum, Kanban, SAFe</span><span>Distributed team leadership</span></div></div>
-        <div><h4>Technical</h4><div class="pills"><span>Cloud migration</span><span>Platform modernisation</span><span>Business analysis</span><span>BPMN, UML</span><span>Machine learning products</span></div></div>
+        <div><h4>AI</h4><div class="pills"><span>Use-case discovery</span><span>Responsible AI</span><span>Rapid prototyping</span><span>AWS Bedrock</span><span>Copilot Studio</span><span>Claude</span></div></div>
+        <div><h4>Strategy</h4><div class="pills"><span>Roadmap prioritisation</span><span>Delivery metrics and OKRs</span><span>Stakeholder management</span></div></div>
+        <div><h4>Delivery</h4><div class="pills"><span>Scrum, Kanban, SAFe</span><span>Jira</span><span>Distributed team leadership</span></div></div>
+        <div><h4>Technical</h4><div class="pills"><span>AWS</span><span>Business analysis</span><span>BPMN, UML</span><span>Machine learning products</span></div></div>
       </div>
     </div>
     <div class="proof">
@@ -282,19 +300,19 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 
 <div class="wrap">
   <section class="sec" aria-labelledby="caps-h">
-    <div class="sec-head"><h2 id="caps-h">What I bring</h2><p>Six capabilities, one person: from the boardroom question to the thing in production.</p></div>
+    <div class="sec-head"><h2 id="caps-h">What I bring</h2><p>From the boardroom question to the thing in production.</p></div>
     <div class="caps">
       <div class="cap"><div class="meta">AI strategy</div><h3>AI adoption and governance</h3><p>Structured discovery to surface and prioritise AI opportunities, paired with governance, human-in-the-loop controls and responsible AI guardrails, so you move fast without decisions you'll regret.</p></div>
       <div class="cap"><div class="meta">Execution</div><h3>Strategy execution and roadmaps</h3><p>Turning executive intent into cross-functional roadmaps with named owners, sequenced priorities and operating cadences that hold.</p></div>
-      <div class="cap"><div class="meta">Product</div><h3>Zero-to-market product leadership</h3><p>End-to-end ownership from brief to live, including shipping ELMO's Experiences module in 4 months with a team of 4.</p></div>
-      <div class="cap"><div class="meta">Delivery</div><h3>Agile delivery at scale</h3><p>Fifteen years coaching Scrum, Kanban and SAFe across teams in Australia, India, the UK and Portugal, by removing blockers, not adding process.</p></div>
+      <div class="cap"><div class="meta">Product</div><h3>Zero-to-market product leadership</h3><p>End-to-end ownership from brief to live: shaping the problem, assembling a small team and shipping fast without cutting corners.</p></div>
+      <div class="cap"><div class="meta">Delivery</div><h3>Agile delivery at scale</h3><p>Fifteen years coaching distributed teams to deliver faster by removing systemic blockers, not adding process.</p></div>
       <div class="cap"><div class="meta">Operating model</div><h3>Capability uplift and ways of working</h3><p>Playbooks, rhythms and governance forums that let organisations scale AI literacy, Agile maturity and delivery visibility on their own.</p></div>
-      <div class="cap"><div class="meta">Transformation</div><h3>Platform modernisation and cloud</h3><p>Mainframe to ASP.NET at Superpartners, on-premises to AWS at Insignia Financial, and Europe's first V.me by Visa wallet implementation.</p></div>
+      <div class="cap"><div class="meta">Transformation</div><h3>Platform modernisation and cloud</h3><p>Leading migrations and platform rebuilds, from mainframes to AWS, with business outcomes setting the priorities rather than the technology.</p></div>
     </div>
   </section>
 
   <section class="sec" id="history" aria-labelledby="hist-h">
-    <div class="sec-head"><h2 id="hist-h">Career history</h2><p>21 years across India, the UK and Australia. The colour shows the kind of work.</p></div>
+    <div class="sec-head"><h2 id="hist-h">Career history</h2><p>India, the UK and Australia. The colour shows the kind of work.</p></div>
 
     <div class="legend" aria-label="Type of work">
       <span><i class="k-ai"></i>AI strategy and adoption</span>
@@ -427,11 +445,9 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   </section>
 
   <section class="sec" aria-labelledby="ideas-h">
-    <div class="sec-head"><h2 id="ideas-h">Ideas in the wild</h2><p>Frameworks I've published, things I've built and what I've written along the way.</p></div>
+    <div class="sec-head"><h2 id="ideas-h">Ideas in the wild</h2><p>What I've written, and what others say about working with me.</p></div>
     <div class="ideas">
-      <a class="idea feature" href="https://lowcodesid.github.io/AI-governance/"><div class="kind">Framework</div><h3>AI Governance Playbook, field reference v1.0</h3><p>12 sections covering risk classification, RACI, use-case prioritisation, responsible AI and executive comms. Built for leaders who need to say yes to AI safely.</p><span class="go">Read the playbook →</span></a>
-      <a class="idea" href="https://www.linkedin.com/pulse/organisational-weather-can-you-predict-your-nextstorm-sid-lammata-twktc/"><div class="kind">Article · Strategy</div><h3>Organisational Weather: can you predict your next storm?</h3><p>Reading the early signals of disruption before they become crises.</p><span class="go">Read on LinkedIn →</span></a>
-      <a class="idea" href="https://lowcodesid.github.io/"><div class="kind">Prototypes</div><h3>AI-assisted and low-code experiments</h3><p>A living log of working apps, built fast to test ideas before anyone commits budget.</p><span class="go">Browse the portfolio →</span></a>
+      <a class="idea feature" href="https://www.linkedin.com/pulse/organisational-weather-can-you-predict-your-nextstorm-sid-lammata-twktc/"><div class="kind">Article · Strategy</div><h3>Organisational Weather: can you predict your next storm?</h3><p>A framework for reading the early signals of organisational disruption before they become crises, and why most leaders only notice the weather once it's already raining.</p><span class="go">Read on LinkedIn →</span></a>
       <a class="idea" href="https://www.linkedin.com/pulse/tourist-visas-demystified-sid-lammata/"><div class="kind">Article · Travel tech</div><h3>Tourist Visas Demystified</h3><p>From the Easy2Visa years: why visa systems are so hard, and how tech could simplify them.</p><span class="go">Read on LinkedIn →</span></a>
       <a class="idea" href="https://www.linkedin.com/pulse/evolution-travel-document-sid-lammata/"><div class="kind">Article · Travel tech</div><h3>The Evolution of the Travel Document</h3><p>From paper stamps to digital credentials, and what borderless identity might look like next.</p><span class="go">Read on LinkedIn →</span></a>
       <a class="idea" href="https://linkedin.com/in/sidlammata"><div class="kind">Profile</div><h3>Recommendations and endorsements</h3><p>What peers and clients say, in their own words.</p><span class="go">View LinkedIn →</span></a>
@@ -439,14 +455,8 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
   </section>
 
   <section class="sec creds-box" aria-labelledby="creds-h">
-    <div class="sec-head"><h2 id="creds-h">Credentials</h2></div>
+    <div class="sec-head"><h2 id="creds-h">Education and industries</h2></div>
     <div class="creds">
-      <div><h3>Certifications</h3><ul>
-        <li><b>AWS Certified AI Practitioner</b><span>Amazon Web Services</span></li>
-        <li><b>SAFe Agilist</b><span>Scaled Agile, Inc.</span></li>
-        <li><b>Certified Scrum Master</b><span>Scrum Alliance</span></li>
-        <li><b>Certified Scrum Product Owner</b><span>Scrum Alliance</span></li>
-      </ul></div>
       <div><h3>Education</h3><ul>
         <li><b>B.Tech, Electrical and Electronics Engineering</b><span>India · the technical foundation under a 20-year strategy career</span></li>
         <li><b>PG Diploma, Event Management</b><span>EMDI Institute of Media and Communication, Bangalore · stakeholder experience and high-pressure logistics</span></li>
@@ -471,7 +481,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px}
 
   <footer>
     <div>Sid Lammata · Melbourne, Australia</div>
-    <nav aria-label="Elsewhere"><a href="tel:+61448234475">0448 234 475</a><a href="mailto:sid.lammata@gmail.com">Email</a><a href="https://linkedin.com/in/sidlammata">LinkedIn</a><a href="https://lowcodesid.github.io/">GitHub</a></nav>
+    <nav aria-label="Elsewhere"><a href="https://lowcodesid.github.io/">GitHub</a></nav>
   </footer>
 </div>
 </main>
