@@ -82,6 +82,10 @@ p,ul,ol,dl,dd,figure{margin:0}
 .inds{display:flex;flex-wrap:wrap;gap:6px}
 .inds span{white-space:nowrap;font-size:13.5px;padding:3px 11px;border-radius:999px;background:linear-gradient(135deg,rgba(255,138,91,.16),rgba(255,210,166,.06));border:1px solid rgba(255,210,166,.22);color:var(--cream)}
 
+.name-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.quals{display:inline-flex;gap:6px;transform:translateY(-6px)}
+.quals abbr{text-decoration:none;font-size:12.5px;font-weight:600;letter-spacing:.02em;padding:3px 9px;border-radius:6px;color:var(--peach);border:1px solid rgba(255,210,166,.35);background:rgba(255,210,166,.08)}
+
 /* credentials */
 .creds-row{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
 .creds-row li{display:flex;align-items:center;gap:9px;font-size:14px;line-height:1.3}
@@ -212,7 +216,7 @@ footer p{color:var(--ink)}
 <header class="hero-band">
 <div class="wrap hero">
     <div>
-      <h1>Sid Lammata</h1>
+      <div class="name-row"><h1>Sid Lammata</h1><span class="quals"><abbr title="Bachelor of Technology, Electrical and Electronics Engineering">B.Tech</abbr><abbr title="Postgraduate Diploma in Event Management, EMDI Bangalore">PGDEM</abbr></span></div>
       <p class="role">AI Strategy and Adoption Consultant, Melbourne</p>
       <div class="contact-row">
       <ul class="reach" aria-label="Contact">
@@ -378,14 +382,6 @@ footer p{color:var(--ink)}
       <li><a href="https://www.linkedin.com/pulse/evolution-travel-document-sid-lammata/"><small>Article</small><b>The Evolution of the Travel Document</b><p>From paper stamps to digital credentials, and where travel identity might go next.</p><em>Read on LinkedIn</em></a></li>
       <li><a href="https://linkedin.com/in/sidlammata"><small>Profile</small><b>Recommendations on LinkedIn</b><p>What people I've worked with say, in their own words.</p><em>View on LinkedIn</em></a></li>
     </ul>
-  </section>
-
-  <section class="edu" aria-labelledby="edu-h">
-    <h2 id="edu-h">Education</h2>
-    <div><ul class="edu-list">
-      <li>B.Tech, Electrical and Electronics Engineering<span>India</span></li>
-      <li>PG Diploma, Event Management<span>EMDI Institute of Media and Communication, Bangalore</span></li>
-    </ul></div>
   </section>
 
   <footer>
