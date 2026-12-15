@@ -60,7 +60,11 @@ p,ul,ol,dl,dd,figure{margin:0}
 .hero{padding:56px 24px 32px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px 64px;align-items:start}
 .hero h1{font-size:clamp(44px,6vw,64px);line-height:1;letter-spacing:-.03em;font-weight:700;color:var(--cream)}
 .role{font-size:17px;color:var(--peach);margin-top:12px;font-weight:500}
-.reach{list-style:none;padding:0;margin-top:18px;display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.reach{list-style:none;padding:0;margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 0}
+.reach li{display:flex;align-items:center}
+.reach li + li::before{content:"|";color:var(--haze);opacity:.6;margin:0 14px}
+.reach a.li-logo{border-bottom:0}
+.reach a.li-logo:hover svg rect{fill:#004182}
 .reach a{display:inline-flex;align-items:center;min-height:36px;font-size:16px;font-weight:500;color:var(--cream);text-decoration:none;border-bottom:1px solid var(--line-dk)}
 .reach a:hover{color:var(--coral);border-color:currentColor}
 .intro{display:flex;flex-direction:column;gap:12px;color:var(--haze);padding-top:6px}
@@ -202,6 +206,8 @@ footer p{color:var(--ink)}
   .cat{padding:18px 16px}
 }
 @media (max-width:600px){
+  .reach a{font-size:14px}
+  .reach li + li::before{margin:0 7px}
   .bar{flex-direction:column}
   .seg{flex:none !important}
   .jobs li{grid-template-columns:auto minmax(0,1fr)}
@@ -223,7 +229,7 @@ footer p{color:var(--ink)}
       <ul class="reach" aria-label="Contact">
         <li><a href="tel:+61448234475">0448 234 475</a></li>
         <li><a href="mailto:sid.lammata@gmail.com">sid.lammata@gmail.com</a></li>
-        <li><a href="https://linkedin.com/in/sidlammata">LinkedIn</a></li>
+        <li><a class="li-logo" href="https://linkedin.com/in/sidlammata" aria-label="LinkedIn profile" title="LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="4" fill="#0A66C2"/><circle cx="7" cy="7.2" r="1.7" fill="#fff"/><rect x="5.5" y="9.6" width="3" height="8.9" fill="#fff"/><path fill="#fff" d="M10.6 9.6h2.9v1.3c.5-.8 1.5-1.5 3-1.5 2.6 0 3.3 1.7 3.3 4v5.1h-3v-4.5c0-1.1-.2-2.1-1.4-2.1-1.3 0-1.8.9-1.8 2.1v4.5h-3z"/></svg></a></li>
       </ul>
       </div>
       <div class="inds-wrap"><p class="inds-label"><b>21 years</b> experience across India, UK, Australia in</p><div class="inds"><span>Trade and Field Services</span><span>Superannuation and Insurance</span><span>HR Tech and Payroll</span><span>Fintech and Payments</span><span>Utilities and Energy</span><span>Higher Education</span><span>Wagering</span><span>Marketplaces</span><span>SaaS</span><span>Travel Tech</span></div></div>
