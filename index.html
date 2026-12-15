@@ -69,7 +69,9 @@ p,ul,ol,dl,dd,figure{margin:0}
 .avail::before{content:"";width:9px;height:9px;border-radius:50%;background:#1FA857;box-shadow:0 0 0 4px rgba(31,168,87,.22)}
 @media (prefers-reduced-motion:no-preference){.avail::before{animation:pulse 2.4s ease-in-out infinite}}
 @keyframes pulse{50%{box-shadow:0 0 0 7px rgba(31,168,87,0)}}
-.facts{margin-top:22px}
+.contact-row{display:flex;flex-wrap:wrap;gap:16px 56px;align-items:flex-start;margin-top:18px}
+.contact-row .reach{margin-top:0}
+.facts{margin-top:4px}
 .facts div{padding:0}
 .facts dt{font-size:13px;color:var(--haze)}
 .facts dd{font-family:var(--display);font-weight:600;font-size:20px;color:var(--coral)}
@@ -212,6 +214,7 @@ footer p{color:var(--ink)}
     <div>
       <h1>Sid Lammata</h1>
       <p class="role">AI Strategy and Adoption Consultant, Melbourne</p>
+      <div class="contact-row">
       <ul class="reach" aria-label="Contact">
         <li><a href="tel:+61448234475">0448 234 475</a></li>
         <li><a href="mailto:sid.lammata@gmail.com">sid.lammata@gmail.com</a></li>
@@ -220,6 +223,7 @@ footer p{color:var(--ink)}
       <dl class="facts">
         <div><dt>Experience</dt><dd>21 years</dd><dd class="where">India, UK, Australia</dd></div>
       </dl>
+      </div>
       <div class="inds-wrap"><p class="inds-label">Industries</p><div class="inds"><span>Trade and Field Services</span><span>Superannuation and Insurance</span><span>HR Tech and Payroll</span><span>Fintech and Payments</span><span>Utilities and Energy</span><span>Higher Education</span><span>Wagering</span><span>Marketplaces</span><span>SaaS</span><span>Travel Tech</span></div></div>
     </div>
     <div class="intro">
